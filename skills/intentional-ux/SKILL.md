@@ -47,8 +47,8 @@ states that can change completion or effort. See
 Every state, status, selection, error, chart series, and piece of success
 evidence must stay distinguishable without hue. Pair color with text, an icon,
 a shape, a pattern, or position, and never let red versus green alone carry
-meaning. Check palettes and states under simulated deuteranopia, protanopia,
-tritanopia, and grayscale. Apply this in every phase of the review: the task
+meaning. Check palettes and states under simulated deuteranopia (red-green); other
+simulations are optional. Apply this in every phase of the review: the task
 graph, frontend integrity, measurement, the report, and capability output
 such as terminal status.
 

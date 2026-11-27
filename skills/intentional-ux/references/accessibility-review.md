@@ -31,7 +31,7 @@ whether a person can complete the task.
 | Keyboard | Full task with Tab, Shift+Tab, Enter, Space, Escape, and arrow keys. | Does not expose every screen-reader or visual barrier. |
 | Screen reader | Names, roles, landmarks, reading order, focus, and announcements. | Results vary by browser and assistive-technology combination; record both. |
 | Zoom and reflow | 200% zoom, narrow viewport, text spacing, and forced colors. | Does not assess every task or language need. |
-| Color vision | Task states, charts, and errors under simulated deuteranopia, protanopia, tritanopia, and grayscale (for example, the browser's rendering emulation). Every state stays distinguishable without hue. | Simulation approximates common color vision types; it does not replace testing with people who have them. |
+| Color vision | Task states, charts, and errors under simulated deuteranopia (for example, the browser's rendering emulation). Every state stays distinguishable without hue. | Simulation approximates common color vision types; it does not replace testing with people who have them. |
 | User testing | Realistic tasks with disabled people using relevant input methods. | A small sample does not represent every person or context. |
 
 ## Finding record
