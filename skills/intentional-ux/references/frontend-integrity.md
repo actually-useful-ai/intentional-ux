@@ -61,5 +61,3 @@ smaller. A change helps surface economy only when discovery, keyboard access,
 recovery, and user control remain equal or improve. Preserve the before/after
 task path, including success evidence and correction routes, before claiming a
 surface benefit.
-
-Created by Luke Steuber.

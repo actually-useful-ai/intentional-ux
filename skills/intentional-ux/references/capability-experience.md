@@ -89,5 +89,3 @@ two active packages share one skill name
 Prefer the smallest repair that makes the route inspectable: one source of
 truth, versioned packaging, explicit projection, collision removal, or a visible
 status check. Do not solve a routing problem by copying another untracked skill.
-
-Created by Luke Steuber.

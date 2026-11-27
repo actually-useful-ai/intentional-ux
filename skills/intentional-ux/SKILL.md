@@ -109,7 +109,3 @@ Write each recommendation so a person can trace it from evidence to an affected
 task path, remediation, and verification. The
 [report contract](references/report-contract.md) defines the required fields,
 surface-preserving before/after paths, and static and optional runtime fixtures.
-
-## Attribution
-
-Created by Luke Steuber.

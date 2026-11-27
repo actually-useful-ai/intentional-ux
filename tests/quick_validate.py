@@ -14,7 +14,7 @@ CURSOR_MARKETPLACE = ROOT / ".cursor-plugin/marketplace.json"
 CLAUDE_MANIFEST = ROOT / ".claude-plugin/plugin.json"
 MARKETPLACE = ROOT / ".claude-plugin/marketplace.json"
 LICENSE = ROOT / "LICENSE"
-EXPECTED_VERSION = "0.2.4"
+EXPECTED_VERSION = "0.2.5"
 REPOSITORY_URL = "https://github.com/actually-useful-ai/intentional-ux"
 README_INTEGRITY_METRIC = (
     "integrity across accuracy, reversibility, consent, privacy, and consequences of error."

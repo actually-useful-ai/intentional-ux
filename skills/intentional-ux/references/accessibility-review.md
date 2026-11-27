@@ -46,5 +46,3 @@ Automated scans and source inspection provide useful evidence. Neither proves
 that the experience works with assistive technology or supports a conformance
 claim. Return each barrier, workaround, and alternate route to the Intentional
 UX task graph.
-
-Created by Luke Steuber.

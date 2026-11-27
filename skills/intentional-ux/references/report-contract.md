@@ -107,5 +107,3 @@ To turn this into a finding, reproduce a stale event after `dispose`, failed
 focus restoration after the relevant route, or a rendered status that diverges
 from the same state transition. Then record the causal path, the evidence level,
 confidence, remediation, and verification above.
-
-Created by Luke Steuber.
