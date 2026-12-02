@@ -2,8 +2,6 @@
 
 Intentional UX examines the latency between intention and outcome. It helps product teams, designers, and frontend developers turn a journey into an inspectable task path, name avoidable interaction cost, and tie a recommendation back to its evidence.
 
-[![Read the guide](https://img.shields.io/badge/Read-Guide-2563eb?style=flat-square)](#reading-path) [![MIT code license](https://img.shields.io/badge/Code-MIT-181717?style=flat-square)](LICENSE) [![Actually Useful AI collection](https://img.shields.io/badge/Actually_Useful_AI-Collection-181717?style=flat-square)](https://github.com/actually-useful-ai)
-
 Start with the task. Measure its path. Record the trade-offs. The deeper
 implementation detail lives in the linked references.
 
@@ -72,15 +70,15 @@ evidence and acceptance checks.
 
 Intentional UX owns the task tuple, state graph, evidence levels, interaction
 costs, and experience acceptance checks. A product, design, frontend, or other
-domain skill owns implementation. Exemplar can set a higher quality target and
-remove performative complexity, but it cannot replace task-path evidence or
-turn an Assumed finding into a Measured one. Chef's Choice can select useful
-capabilities. Accessibility remains authoritative for semantic and
-assistive-technology compliance.
+domain skill owns implementation. A quality reviewer can set a quality target
+and identify unnecessary complexity, but cannot replace task-path evidence or
+turn an Assumed finding into a Measured one. Capability selection does not
+change these ownership boundaries. An accessibility review remains authoritative
+for semantic and assistive-technology compliance.
 
-For an exceptional experience pass, first make the person's path and success
-evidence explicit. Use that evidence to choose the highest-value improvement,
-then require both observable task success and Exemplar's completion gate.
+For a quality review, first make the person's path and success evidence
+explicit. Use that evidence to choose an improvement, then require both
+observable task success and the quality review's acceptance checks.
 
 ## State the evidence
 
@@ -248,11 +246,3 @@ cursor-agent
 
 Open `/plugin` in the interactive agent and install Intentional UX at user
 scope. The account-scoped installation is then available in the IDE and CLI.
-
-## Related
-
-- [Craft](https://github.com/actually-useful-ai/craft)
-- [Team](https://github.com/actually-useful-ai/team)
-- [Humanize](https://github.com/actually-useful-ai/humanize)
-- [Accessibility Devkit](https://github.com/actually-useful-ai/accessibility-devkit)
-- [Platforms](https://github.com/actually-useful-ai/platforms)
