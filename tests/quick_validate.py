@@ -40,7 +40,7 @@ README_CONTRACT = (
     "Route semantic and assistive-technology compliance to an accessibility review.",
     "skills/intentional-ux/references/accessibility-review.md",
     "Intentional UX owns the task tuple, state graph, evidence levels, interaction costs, and experience acceptance checks.",
-    "Exemplar can set a higher quality target",
+    "A quality reviewer can set a quality target",
 )
 README_SECTIONS = (
     "Measure the path",
@@ -123,7 +123,7 @@ REQUIRED = {
         "discovery, keyboard access, recovery, and user control remain equal or better",
         "frontend integrity",
         "capability experience",
-        "Exemplar sets the quality target",
+        "A quality reviewer sets the quality target",
         "report contract",
         "Color is never the only signal",
         "color vision",
@@ -190,8 +190,8 @@ REQUIRED = {
         "nearby negative trigger",
         "missing optional capability",
         "observable success evidence",
-        "Skill Auditor owns read-only evidence",
-        "Skill Creator owns authorized changes",
+        "A read-only audit owns evidence",
+        "Source maintenance owns authorized changes",
         "never by color alone",
     ],
     "baseline": [
@@ -207,7 +207,7 @@ REQUIRED = {
         "positive trigger",
         "nearby negative trigger",
         "missing-capability fallback",
-        "Exemplar sets the quality target",
+        "quality reviewer sets the quality target",
         "requested task outcome",
     ],
 }

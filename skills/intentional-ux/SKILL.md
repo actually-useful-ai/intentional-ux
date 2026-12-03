@@ -13,15 +13,15 @@ uncertainty rather than compressing it into a single UX score.
 
 Intentional UX owns the task tuple, state graph, evidence levels, interaction
 costs, and experience acceptance checks. The most specific domain skill owns
-implementation. When Exemplar is active, Exemplar sets the quality target and
-anti-performance filter; it does not replace path evidence or relabel an
-Assumed finding as Measured. Chef's Choice may select useful capabilities but
-does not change these ownership boundaries. Accessibility remains authoritative
-for semantic and assistive-technology compliance.
+implementation. A quality reviewer sets the quality target and checks for
+unnecessary complexity; this review does not replace path evidence or relabel an
+Assumed finding as Measured. Capability selection does not change these
+ownership boundaries. An accessibility review remains authoritative for semantic
+and assistive-technology compliance.
 
-For an exceptional experience pass, use the task graph and evidence to choose
-the highest-value improvement, then require both observable success evidence
-and Exemplar's completion gate.
+For a quality review, use the task graph and evidence to choose an improvement,
+then require both observable success evidence and the quality review's
+acceptance checks.
 
 ## Start with a task
 

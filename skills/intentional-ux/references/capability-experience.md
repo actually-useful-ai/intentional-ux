@@ -49,12 +49,12 @@ that the host never loads.
 ## Composition ownership
 
 Intentional UX verifies the path from discovery through the requested outcome.
-Skill Auditor owns read-only evidence about structure, routing, provenance, and
-source/install drift. Skill Creator owns authorized changes to canonical source,
-packaging, and installation. Exemplar may raise the quality target, but a
-well-presented package is not successful until the intended behavior resolves
-and produces observable task success. Chef's Choice selects capabilities; that
-selection is an intermediate state rather than completion evidence.
+A read-only audit owns evidence about structure, routing, provenance, and
+source/install drift. Source maintenance owns authorized changes to canonical
+source, packaging, and installation. A quality reviewer may raise the quality
+target, but a well-presented package is not successful until the intended
+behavior resolves and produces observable task success. Capability selection
+is an intermediate state rather than completion evidence.
 
 ## Acceptance checks
 
